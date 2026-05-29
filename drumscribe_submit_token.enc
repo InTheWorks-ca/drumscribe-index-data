@@ -1,0 +1,10 @@
+{
+  "format": "drumscribe-index-encrypted-v1",
+  "kdf": "PBKDF2-SHA256",
+  "iterations": 600000,
+  "salt": "ffobU60ovjfdAHYvAYU25A==",
+  "cipher": "AES-GCM-256",
+  "iv": "HTX0d1rGqIe19z5m",
+  "data": "SpGrwWC6/8taOgOKMtKDJ+m9f408QGMyFUcjVu0tc+mnsaNl788b6pwvVTILFz/7lmfn7jH5AfmqXUlQajv+c9gUysQ2BVEWOEokwyfKcMD6HVz6xdwIUQq/Enal3b/MTgKdhGBCdtqyWE30acc=",
+  "created_utc": "2026-05-29T02:16:35.174Z"
+}
